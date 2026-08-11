@@ -35,9 +35,3 @@ weekly and yearly seasonality.
 The model was used to forecast electricity demand for
 365 days and evaluated against the actual 2019 data.
 
-## Files
-
-- `report/` - Project report
-- `code/` - R source code
-- `data/` - Dataset
-- `results/` - Forecast results
