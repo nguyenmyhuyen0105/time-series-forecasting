@@ -42,19 +42,6 @@ The model successfully captured the main weekly and yearly seasonal patterns, al
 * `forecast`
 * `astsa`
 * `zoo`
-
-## Files
-
-```text
-├── README.md
-├── report/
-│   └── BaiTap2_PhanTichDuLieu_final2.pdf
-├── code/
-│   └── forecasting.R
-└── results/
-    └── forecast_results.csv
-```
-
 ## Author
 
 **Nguyen My Huyen**
